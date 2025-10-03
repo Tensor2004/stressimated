@@ -1,0 +1,7 @@
+{
+  "name": "stressimated",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
