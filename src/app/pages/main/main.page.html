@@ -1,0 +1,38 @@
+<ion-header translucent>
+  <ion-toolbar color="transparent">
+    <ion-title class="page-title">Welcome to Stressimated</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content fullscreen class="home-bg">
+  <ion-grid>
+    <ion-row>
+      <ion-col size="6">
+        <ion-card class="fidget-card spinner" routerLink="/tools" [queryParams]="{tool: 'spinner'}">
+          🌀
+          <ion-card-header>Spinner</ion-card-header>
+        </ion-card>
+      </ion-col>
+      <ion-col size="6">
+        <ion-card class="fidget-card bubble" routerLink="/tools" [queryParams]="{tool: 'bubble'}">
+          🫧
+          <ion-card-header>Bubble Pop</ion-card-header>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+    <ion-row>
+      <ion-col size="6">
+        <ion-card class="fidget-card stressball" routerLink="/tools" [queryParams]="{tool: 'stressball'}">
+          🤲
+          <ion-card-header>Stress Ball</ion-card-header>
+        </ion-card>
+      </ion-col>
+      <ion-col size="6">
+        <ion-card class="fidget-card cube" routerLink="/tools" [queryParams]="{tool: 'cube'}">
+          🎮
+          <ion-card-header>Fidget Cube</ion-card-header>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>

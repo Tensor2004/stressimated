@@ -1,0 +1,16 @@
+.custom-tabbar {
+  border-radius: 20px 20px 0 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(12px);
+  padding: 6px 0;
+}
+
+ion-tab-button {
+  --color: #bbb;
+  --color-selected: #ffffff;
+  transition: all 0.3s ease;
+}
+
+ion-tab-button.tab-selected {
+  transform: scale(1.1);
+}

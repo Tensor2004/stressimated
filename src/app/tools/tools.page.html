@@ -1,0 +1,38 @@
+<ion-header translucent>
+  <ion-toolbar color="transparent">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title class="page-title">{{ tool | titlecase }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content fullscreen class="tools-bg" text-center>
+  <ng-container [ngSwitch]="tool">
+    <!-- Spinner -->
+    <div *ngSwitchCase="'spinner'" class="spinner" (swipe)="spin($event)"></div>
+
+    <!-- Bubble -->
+    <div *ngSwitchCase="'bubble'">
+      <ion-grid>
+        <ion-row *ngFor="let row of bubbles; let i=index">
+          <ion-col *ngFor="let bubble of row; let j=index">
+            <ion-button shape="round" [color]="bubble ? 'success' : 'medium'" (click)="popBubble(i,j)">
+              {{ bubble ? '🫧' : '💨' }}
+            </ion-button>
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+    </div>
+
+    <!-- Stress Ball -->
+    <div *ngSwitchCase="'stressball'" class="stress-ball"
+         (mousedown)="squeeze()" (mouseup)="release()"></div>
+
+    <!-- Fidget Cube -->
+    <div *ngSwitchCase="'cube'" class="cube-container">
+      <ion-button (click)="clickCube()">🔘 Button</ion-button>
+      <ion-toggle (ionChange)="toggleCube($event)">Switch</ion-toggle>
+    </div>
+  </ng-container>
+</ion-content>

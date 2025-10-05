@@ -1,0 +1,14 @@
+<ion-header translucent>
+  <ion-toolbar color="transparent">
+    <ion-title class="page-title">Therapeutic Sounds</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content fullscreen class="sounds-bg">
+  <ion-list>
+    <ion-item button detail="false" class="sound-item" (click)="playSound('rain')">🌧 Rain</ion-item>
+    <ion-item button detail="false" class="sound-item" (click)="playSound('ocean')">🌊 Ocean</ion-item>
+    <ion-item button detail="false" class="sound-item" (click)="playSound('birds')">🐦 Birds</ion-item>
+    <ion-item button detail="false" class="sound-item" (click)="playSound('wind')">💨 Wind</ion-item>
+  </ion-list>
+</ion-content>

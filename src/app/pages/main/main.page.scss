@@ -1,0 +1,32 @@
+.home-bg {
+  --background: var(--ion-background-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page-title {
+  text-align: center;
+  color: var(--ion-text-color);
+  font-weight: bold;
+}
+
+.fidget-card {
+  text-align: center;
+  font-size: 42px;
+  border-radius: 20px;
+  color: #fff;
+  padding: 20px;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.fidget-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.spinner { background: linear-gradient(135deg, #3880ff, #4cd964); }
+.bubble { background: linear-gradient(135deg, #ff6f61, #ff9a8b); }
+.stressball { background: linear-gradient(135deg, #6a11cb, #2575fc); }
+.cube { background: linear-gradient(135deg, #ff9a9e, #fad0c4); }
+

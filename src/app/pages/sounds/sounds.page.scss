@@ -1,0 +1,27 @@
+.sounds-bg {
+  --background: var(--ion-background-color);
+}
+
+.page-title {
+  text-align: center;
+  color: var(--ion-text-color);
+  font-weight: bold;
+}
+
+.sound-item {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--ion-text-color);
+  border-radius: 14px;
+  margin: 12px;
+  padding: 18px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.sound-item:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}

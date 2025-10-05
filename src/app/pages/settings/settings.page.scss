@@ -1,0 +1,21 @@
+.settings-bg {
+  --background: var(--ion-background-color);
+}
+
+.page-title {
+  text-align: center;
+  color: var(--ion-text-color);
+  font-weight: bold;
+}
+
+ion-item {
+  margin: 12px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+}
+
+ion-label {
+  font-size: 18px;
+  color: var(--ion-text-color);
+}
